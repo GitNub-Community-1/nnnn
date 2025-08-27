@@ -1,0 +1,5 @@
+C:\Users\LLC LEADER\OneDrive\Рабочий стол\C# Course\consoleapp\SLN\KIL\HWM2\obj\Debug\net9.0\HWM2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LLC LEADER\OneDrive\Рабочий стол\C# Course\consoleapp\SLN\KIL\HWM2\obj\Debug\net9.0\HWM2.AssemblyInfoInputs.cache
+C:\Users\LLC LEADER\OneDrive\Рабочий стол\C# Course\consoleapp\SLN\KIL\HWM2\obj\Debug\net9.0\HWM2.AssemblyInfo.cs
+C:\Users\LLC LEADER\OneDrive\Рабочий стол\C# Course\consoleapp\SLN\KIL\HWM2\obj\Debug\net9.0\HWM2.csproj.CoreCompileInputs.cache
+C:\Users\LLC LEADER\OneDrive\Рабочий стол\C# Course\consoleapp\SLN\KIL\HWM2\obj\Debug\net9.0\HWM2.sourcelink.json

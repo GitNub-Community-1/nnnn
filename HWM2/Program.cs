@@ -1,2 +1,9 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using HWM2;
+PhotoBook defaultBook = new PhotoBook();
+Console.WriteLine(defaultBook.GetNumberPages()); 
+
+PhotoBook customBook = new PhotoBook(24);
+Console.WriteLine(customBook.GetNumberPages()); 
+
+BigPhotoBook bigBook = new BigPhotoBook();
+Console.WriteLine(bigBook.GetNumberPages()); 
